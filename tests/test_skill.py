@@ -39,7 +39,8 @@ class SkillTest(unittest.TestCase):
         second = re.search(r"^2\. ", self.body, re.M).start()
         step = self.body[first:second]
         for command in ("fav --version", "0.1.0", "pipx install fav", "uv tool install fav",
-                        "brew install service-dept/tap/fav", "README"):
+                        "brew install powerful-user/tap/fav", "README",
+                        "https://github.com/powerful-user/fav#set-up-your-x-app"):
             self.assertIn(command, step)
 
     def test_reworded_lines(self):

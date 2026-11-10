@@ -33,7 +33,7 @@ class ReadmeTest(unittest.TestCase):
 
     def test_install(self):
         part = self.part("Install")
-        for line in ("pipx install fav", "uv tool install fav", "brew install service-dept/tap/fav", "3.11",
+        for line in ("pipx install fav", "uv tool install fav", "brew install powerful-user/tap/fav", "3.11",
                      "FTS5", "X_ENVIRONMENT"):
             self.assertIn(line, part)
 
@@ -59,7 +59,7 @@ class ReadmeTest(unittest.TestCase):
     def test_with_an_agent(self):
         part = self.part("With an agent")
         self.assertIn("git clone --depth 1 --branch v", part)
-        self.assertIn("https://github.com/service-dept/fav", part)
+        self.assertIn("https://github.com/powerful-user/fav", part)
         self.assertIn("skills/fav", part)
 
     def test_files_and_development(self):
@@ -75,7 +75,7 @@ class ReadmeTest(unittest.TestCase):
     def test_license(self):
         part = self.part("License")
         self.assertIn("MIT", part)
-        self.assertIn("fav by Service Dept.", part)
+        self.assertIn("fav by Josh M. Osborne.", part)
 
     def test_no_old_name(self):
         self.assertNotIn(OLD_NAME, self.text.lower())

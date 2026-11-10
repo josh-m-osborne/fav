@@ -13,7 +13,7 @@ fav runs on Linux and macOS. It needs Python 3.11 or later and SQLite with FTS5.
 ```
 pipx install fav
 uv tool install fav
-brew install service-dept/tap/fav
+brew install powerful-user/tap/fav
 ```
 
 ## Set up your X app
@@ -108,7 +108,7 @@ The figure fav prints is its own estimate. X documents that the same resource re
 The skill is not part of the PyPI package or the Homebrew formula. Get `skills/fav` for the version you installed, from the git tag or from that release's source archive:
 
 ```
-git clone --depth 1 --branch v<version> https://github.com/service-dept/fav
+git clone --depth 1 --branch v<version> https://github.com/powerful-user/fav
 ```
 
 The instructions are in [skills/fav/SKILL.md](skills/fav/SKILL.md). Copy or link that directory into the skills directory your agent reads.
@@ -140,4 +140,4 @@ FAV_LIVE=1 tests/live_smoke.sh
 
 ## License
 
-fav by Service Dept. MIT. See [LICENSE](LICENSE).
+fav by Josh M. Osborne. MIT. See [LICENSE](LICENSE).

@@ -6,7 +6,7 @@ import unittest
 
 from tests.helpers import ROOT, source_tree_only
 
-REPO = "https://github.com/service-dept/fav"
+REPO = "https://github.com/powerful-user/fav"
 
 
 @source_tree_only
@@ -79,7 +79,7 @@ class LicenseTest(unittest.TestCase):
         with open(os.path.join(ROOT, "LICENSE"), encoding="utf-8") as fh:
             text = fh.read()
         self.assertTrue(text.startswith("MIT License\n"))
-        self.assertIn("Copyright (c) 2026 Service Dept\n", text)
+        self.assertIn("Copyright (c) 2026 Josh M. Osborne\n", text)
 
 
 if __name__ == "__main__":

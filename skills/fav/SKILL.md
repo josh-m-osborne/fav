@@ -17,9 +17,9 @@ live X or from bookmarks.
 1. **Check that fav is installed.** When `fav` is not on PATH, or
    `fav --version` prints a version below 0.1.0, give the three install
    commands: `pipx install fav`, `uv tool install fav`,
-   `brew install service-dept/tap/fav`. Point a user with no X developer
+   `brew install powerful-user/tap/fav`. Point a user with no X developer
    app at the setup section of the README
-   (`https://github.com/service-dept/fav#set-up-your-x-app`), then stop
+   (`https://github.com/powerful-user/fav#set-up-your-x-app`), then stop
    without reaching X another way.
 
 2. **Pick the cheapest command.** Add `--json` when you need fields

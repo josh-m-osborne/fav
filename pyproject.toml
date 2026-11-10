@@ -22,9 +22,9 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/service-dept/fav"
-Repository = "https://github.com/service-dept/fav"
-Issues = "https://github.com/service-dept/fav/issues"
+Homepage = "https://github.com/powerful-user/fav"
+Repository = "https://github.com/powerful-user/fav"
+Issues = "https://github.com/powerful-user/fav/issues"
 
 [project.scripts]
 fav = "fav.__main__:main"
@@ -47,8 +47,8 @@ path = "README.md"
 
 [[tool.hatch.metadata.hooks.fancy-pypi-readme.substitutions]]
 pattern = '\]\(LICENSE\)'
-replacement = '](https://github.com/service-dept/fav/blob/main/LICENSE)'
+replacement = '](https://github.com/powerful-user/fav/blob/main/LICENSE)'
 
 [[tool.hatch.metadata.hooks.fancy-pypi-readme.substitutions]]
 pattern = '\]\(skills/'
-replacement = '](https://github.com/service-dept/fav/blob/main/skills/'
+replacement = '](https://github.com/powerful-user/fav/blob/main/skills/'

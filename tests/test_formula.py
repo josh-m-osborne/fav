@@ -19,7 +19,7 @@ class FormulaTest(unittest.TestCase):
 
     def test_shape(self):
         for line in ("class Fav < Formula", "  include Language::Python::Virtualenv",
-                     '  homepage "https://github.com/service-dept/fav"', '  license "MIT"',
+                     '  homepage "https://github.com/powerful-user/fav"', '  license "MIT"',
                      '  depends_on "python@3.14"', "    virtualenv_install_with_resources"):
             self.assertIn(line + "\n", self.text)
         self.assertNotIn("resource ", self.text)
@@ -54,9 +54,9 @@ class HomebrewWorkflowTest(unittest.TestCase):
     def test_steps(self):
         self.assertIn("os: [macos-latest, ubuntu-latest]", self.text)
         self.assertIn("uses: Homebrew/actions/setup-homebrew@e99025eb970cfa124b8284a35463d87426917478", self.text)
-        steps = ["brew tap-new --no-git service-dept/fav-ci", "brew style service-dept/fav-ci/fav",
-                 "brew install --build-from-source service-dept/fav-ci/fav",
-                 "brew audit --strict service-dept/fav-ci/fav", "brew test service-dept/fav-ci/fav"]
+        steps = ["brew tap-new --no-git powerful-user/fav-ci", "brew style powerful-user/fav-ci/fav",
+                 "brew install --build-from-source powerful-user/fav-ci/fav",
+                 "brew audit --strict powerful-user/fav-ci/fav", "brew test powerful-user/fav-ci/fav"]
         positions = [self.text.index(step) for step in steps]
         self.assertEqual(positions, sorted(positions))
 
