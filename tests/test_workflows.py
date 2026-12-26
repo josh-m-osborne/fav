@@ -96,5 +96,20 @@ class PublishWorkflowTest(unittest.TestCase):
         self.assertNotEqual(self.tag_check(fav.__version__), 0)
 
 
+@source_tree_only
+class NodeRuntimeTest(unittest.TestCase):
+    # The first major of each action whose default runtime is Node 24. GitHub
+    # deprecated Node 20 on its runners in September 2025.
+    NODE24 = {"checkout": 5, "setup-python": 6, "upload-artifact": 6, "download-artifact": 7}
+
+    def test_actions_run_on_node24(self):
+        folder = os.path.join(ROOT, ".github", "workflows")
+        for name in sorted(os.listdir(folder)):
+            for action, major in re.findall(r"uses: actions/([\w-]+)@v(\d+)", read(name)):
+                with self.subTest(workflow=name, action=action):
+                    self.assertIn(action, self.NODE24)
+                    self.assertGreaterEqual(int(major), self.NODE24[action])
+
+
 if __name__ == "__main__":
     unittest.main()
